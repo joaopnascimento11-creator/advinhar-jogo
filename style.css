@@ -1,0 +1,16 @@
+.jogo{
+    border: 1px solid, black;
+    border-radius: 15px;
+    margin: 300px auto;
+    width: 360px;
+    box-shadow: 0px 4px 10 px rgba(82, 82, 82, 0.733);
+    text-align: center;
+}
+
+button{
+    background-color:rgb(93, 163, 255);
+    color: white;
+    width: 300px;
+    margin: 20px;
+}
+
